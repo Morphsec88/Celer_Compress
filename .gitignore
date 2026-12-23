@@ -1,0 +1,4 @@
+*.ent
+*.restored.*
+__pycache__/
+*.log
