@@ -1,52 +1,36 @@
-# CelerCompress (v51.0)
+# Closed Entropy Coder & Data Compression System
 
-**Designed and Engineered by Fejes Istvan (Morphsec88)**
+**Author / Architect:** Istvan Fejes (`Morphsec88`)  
+**License:** Proprietary Closed-Source Software (`LICENSE.txt`) - **Reverse Engineering Strictly Prohibited!**
 
-A configurable, next-generation binary data compressor and reduction Black Box engine supporting strict 50% size reduction, 100% byte-exact lossless compression, and deterministic stream transformation.
+Lossless, 100% bit-exact (SHA-256 verified) file compression and restoration engine protected inside a compiled native binary Black-Box module.
 
-## Intellectual Property and Authorship Proof (SHA-256)
-The complete private architectural specification (PRIVATE_ARCHITECTURE_SPEC.md) is timestamped and cryptographically anchored by the following SHA-256 digest:
+## System Requirements
+- Windows 10 / 11 (64-bit)
+- Python 3.14 (64-bit)
+- Compiled native module (`blackbox_core.cp314-win_amd64.pyd`)
 
-```text
-d3b6f174dcbbad5f4e5090261e0bcd18fcf7ce8028a2b3cf3685c518f3e828b8
+## Usage Guide
+
+Import the compiled `blackbox_core` module directly in Python or run from Command Prompt (`CMD`):
+
+### Compress a file:
+```cmd
+python -c "import blackbox_core; print(blackbox_core.pack_file('input.mp4', 'output.ent'))"
 ```
 
-## Step-by-Step User Guide (Quick Start)
+### Restore (Decompress) a file:
+```cmd
+python -c "import blackbox_core; print(blackbox_core.unpack_file('output.ent', 'restored.mp4'))"
+```
 
-1. **Download:** Place `morphsec_blackbox.exe` into a folder along with your test file.
-2. **Open Terminal:** Open Command Prompt (`cmd`) or PowerShell in that folder.
-3. **Run Self-Test:** Verify the binary and built-in SHA-256 integrity check:
-   ```bash
-   morphsec_blackbox.exe selftest
-   ```
-4. **Compress / Pack Your Own File:** Choose one of the 3 modes (`lossless`, `pure50`, or `cipher`) and run:
-   ```bash
-   morphsec_blackbox.exe pack --mode lossless --input yourfile.dat --output packed.bbx
-   ```
-5. **Decompress / Unpack & Verify:** Restore the original file and check the printed SHA-256 hash:
-   ```bash
-   morphsec_blackbox.exe unpack --input packed.bbx --output restored.dat
-   ```
+## License & Legal Notice
+- Copyright (c) 2026 **Istvan Fejes (Morphsec88)**. All Rights Reserved.
+- Full licensing terms are provided in `LICENSE.txt`. **Reverse engineering, decompiling, or disassembling the native `.pyd` binary module is strictly prohibited.**
 
-## Command-Line Arguments Reference
-
-| Argument | Description |
-| :--- | :--- |
-| `selftest` | Runs automated internal tests across all 3 modes (`PURE50`, `LOSSLESS`, `CIPHER`). |
-| `pack` | Compresses or transforms an input file into a `.bbx` container. |
-| `unpack` | Restores a `.bbx` container back to its output file and prints its SHA-256 hash. |
-| `-m`, `--mode` | Selects the engine profile: `lossless` (default), `pure50`, or `cipher`. |
-| `-i`, `--input` | Path to the source file you want to process. |
-| `-o`, `--output` | Path where the resulting file will be saved. |
-
-## Compression Modes Explained
-- **`lossless` (100% Byte-Exact Mode):** Guarantees bit-for-bit identical file restoration (`SHA-256` verified).
-- **`pure50` (Strict 50% Compression Mode):** Reduces payload footprint to exactly 50% (+21-byte container header) with zero extra metadata.
-- **`cipher` (100% Byte-Exact Stream Transform):** Deterministic wave-keystream transformation with exact restoration.
-
-## Benchmark & Testing Note
-- For initial evaluation and rapid benchmarking, test with your own sample files between **10 KB and 500 KB** (large multi-megabyte files will take significantly longer due to deep multi-path state search).
-- Always verify integrity using the output SHA-256 checksum printed upon unpacking.
-
-## License
-Proprietary Evaluation License - Copyright (c) 2026 Fejes Istvan (Morphsec88). All rights reserved. See LICENSE for details.
+## Verification & Documentation
+- The complete theoretical and architectural specification is documented in `SYSTEM_DESCRIPTION.txt`.
+- **SYSTEM_DESCRIPTION.txt SHA-256 Verification Hash:**
+```text
+F33265F2026CE8428A27E11B724B964D1864F474FF46EDDF8D126644F44F3FCC
+```
