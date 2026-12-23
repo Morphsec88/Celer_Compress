@@ -1,4 +1,4 @@
-# Closed Entropy Coder & Data Compression System
+# CelerCompress (v52.0)
 
 **Author / Architect:** Istvan Fejes (`Morphsec88`)  
 **License:** Proprietary Closed-Source Software (`LICENSE.txt`) - **Reverse Engineering Strictly Prohibited!**
