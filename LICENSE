@@ -1,0 +1,12 @@
+PROPRIETARY EVALUATION AND TESTING LICENSE
+Copyright (c) 2026 Fejes Istvan (Morphsec88). All Rights Reserved.
+
+1. GRANT OF EVALUATION RIGHT
+Permission is granted to download and execute the compiled binary release of Morphsec88 Black Box Engine solely for evaluation, benchmarking, and testing purposes.
+
+2. STRICT RESTRICTIONS
+- You may NOT decompile, disassemble, reverse-engineer, or attempt to extract the underlying proprietary algorithms or state transitions from the compiled binary.
+- Redistribution, commercial use, or derivative works without explicit written permission from Fejes Istvan (Morphsec88) are strictly prohibited.
+
+3. DISCLAIMER
+THE SOFTWARE IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND.
