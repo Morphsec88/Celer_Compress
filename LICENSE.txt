@@ -1,0 +1,4 @@
+PROPRIETARY SOFTWARE LICENSE AGREEMENT - CELERCOMPRESS (v53.0)
+Copyright (c) 2026 Istvan Fejes (Morphsec88). All Rights Reserved.
+
+Reverse engineering, decompiling, or disassembling the compiled .exe / .pyd binaries or SYSTEM_DESCRIPTION.txt is strictly prohibited without prior written consent from the Author.
