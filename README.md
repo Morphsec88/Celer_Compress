@@ -20,7 +20,7 @@ Full MP4 Video Containers
 Combined Mixed Suite
 	5 heterogeneous files (13.79 MB)	6.96%	2.50%	+4.46%	100.00% (SHA-256 Match)
 
-Verified Benchmark Results vs. Standard ZIP (Level 9)Exportálás Táblázatok-fájlba
+Verified Benchmark Results vs. Standard ZIP (Level 9) 
 
 Repository Components
 
@@ -46,7 +46,7 @@ import blackbox_core
 
 blackbox_core.pack_file("input.mp4", "output.ent")
 blackbox_core.unpack_file("output.ent", "restored.mp4")
-Körültekintően használja a kódot.
+
 
 License & Legal Notice
 
